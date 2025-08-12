@@ -1,0 +1,14 @@
+{
+    "editor.formatOnSave": true,
+    "[php]": {
+        "editor.defaultFormatter": "junstyle.php-cs-fixer"
+    },
+    "php-cs-fixer.executablePath": "${workspaceFolder}/vendor/composer/bin/php-cs-fixer",
+    "php-cs-fixer.config": ".php-cs-fixer.dist.php",
+    "php-cs-fixer.onsave": true,
+    "php-cs-fixer.documentFormattingProvider": true,
+    "[js]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+    },
+    "prettier.configPath": "${workspaceFolder}/.prettierrc"
+}

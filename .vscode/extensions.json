@@ -4,5 +4,6 @@
         "DEVSENSE.composer-php-vscode",
         "junstyle.php-cs-fixer",
         "redhat.vscode-yaml",
+        "esbenp.prettier-vscode"
     ]
 }
