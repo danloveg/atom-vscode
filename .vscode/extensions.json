@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        "DEVSENSE.phptools-vscode",
+        "DEVSENSE.composer-php-vscode",
+        "junstyle.php-cs-fixer",
+        "redhat.vscode-yaml",
+    ]
+}
