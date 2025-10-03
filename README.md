@@ -1,6 +1,6 @@
-# atom-vscode
+# AtoM VSCode Development Setup
 
-VSCode configuration for working on [artefactual/atom](https://github.com/artefactual/atom).
+This repository contains VSCode configuration files for working on [artefactual/atom](https://github.com/artefactual/atom).
 
 Includes configuration for the following:
 
@@ -29,3 +29,7 @@ To install recommended extensions:
 1. Open the Extensions tab
 2. Search for **@recommended**
 3. Install all extensions in the list of recommended extensions
+
+## Debugging
+
+Information on using the debugger can be found in the [AtoM documentation](https://accesstomemory.org/en/docs/latest/dev-manual/env/compose/#debugging-the-application).
