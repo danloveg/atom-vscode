@@ -8,16 +8,17 @@ Includes configuration for the following:
 - Setup to run php-cs-fixer automatically when saving PHP files
 - Setup to run prettier automatically when saving JS files
 
-To install, clone this repository, clone atom, and create a symlink to this repository in your cloned atom repository.
+To install, add this repository as a submodule of your working AtoM repository.
 
 ```shell
 # Clone atom if you haven't already
 git clone https://github.com/artefactual/atom.git
 
-# Clone this repo
-git clone https://github.com/danloveg/atom-vscode.git
+# Enter the atom directory
+cd atom
 
-ln -s ~+/atom-vscode/.vscode ~+/atom/.vscode
+# Install this repository as a submodule
+git submodule add --force https://github.com/danloveg/atom-vscode.git .vscode`
 ```
 
 Now when you open the atom repository in VSCode, you should have a `.vscode` directory that is symbolically linked to this repo's `.vscode` directory.
